@@ -1,0 +1,10 @@
+n = input("Digite algo: ")
+
+print("O tipo do dado digitado é: ", type(n))
+print('É só espaço(s)? ', n.isspace())
+print('Tem apenas letras e/ou números? ', n.isalnum())
+print('É só númweo? ', n.isnumeric())
+print('É só alfabético? ', n.isalpha())
+print('ESTÁ TUDO MAIÚSCULO? ', n.isupper())
+print('está tudo minusculo? ', n.islower())
+print('Está Capitalizado? ', n.istitle())
